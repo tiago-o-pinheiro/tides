@@ -1,81 +1,86 @@
-# Tides
+<p align="center">
+  <img src="docs/images/banner.png" alt="Tides, a mood journal" width="720">
+</p>
 
-Tides was a private journal app. You wrote how your day felt, and an AI reading connected it with what you had written on earlier days. I designed and built it on my own between February and November 2026, published it on Google Play, and closed it in December 2026.
+<p align="center">
+  A private journal where an AI reading connected each entry with your earlier days.<br>
+  I built it on my own from February to November 2026, closed it in December and opened the code.
+</p>
 
-I'm opening the code because the project ended, and what it taught me is worth more in public than in a private repository. This is a single snapshot of the final code: the private repository had 4,405 commits and 241 pull requests.
+<p align="center">
+  <img alt="Status: closed" src="https://img.shields.io/badge/status-closed-lightgrey">
+  <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue">
+  <img alt="Expo SDK 54" src="https://img.shields.io/badge/Expo-SDK%2054-000020?logo=expo&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white">
+</p>
+
+<p align="center">
+  <img src="docs/images/today.png" width="150" alt="Today">
+  <img src="apps/web/public/shots/2026-11/en/write-391.webp" width="150" alt="Writing an entry">
+  <img src="apps/web/public/shots/2026-11/en/reading-391.webp" width="150" alt="The reading">
+  <img src="apps/web/public/shots/2026-11/en/journal-391.webp" width="150" alt="Journal">
+  <img src="apps/web/public/shots/2026-11/en/echoes-391.webp" width="150" alt="Echoes">
+</p>
 
 ## What I learned
 
-**AI made me fast, and that was the trap.** With Claude Code and Codex I could build a feature in an afternoon, so I never stopped adding: an astrology layer, a statistics engine, notifications, widgets, a subscription, an admin console, three languages. Building was never the bottleneck. Deciding what not to build was, and I didn't set a limit.
+- **AI made me fast, and I never set a limit.** Features were cheap to build, so I kept adding them.
+- **My need wasn't a shared need.** About 150 accounts signed up. By December nobody was writing.
+- **Research the market before the idea.** I studied competitors months in. The answer was distribution, not product.
+- **Better isn't enough.** Tides compared well with its competitors, and people still didn't find it.
+- **Start with less.** Answer one question first: do people come back?
+- **Know when to stop.** Closing it and opening the code was the honest ending.
 
-**My need wasn't a shared need.** I built the journal I wanted for myself. About 150 accounts signed up, many of them store reviewers' test accounts, and by December nobody was writing.
+## What it did
 
-**Research the market before the great idea.** I studied 19 competing apps in August, months after I started. The study said the problem was distribution, not the product. That should have been week one, before any code.
+| | |
+|---|---|
+| **Write** | A mood word and a few lines about your day. |
+| **Reading** | An AI reading links the entry with earlier days. A second model checks every claim against your own words. |
+| **Memory** | Themes, people and places taken from what you wrote. |
+| **Journal** | Past entries, anniversaries and days under a similar sky. |
+| **Extras** | Optional astrology, mood and weather statistics, Android widgets, English, Spanish and Brazilian Portuguese. |
 
-**A better app doesn't win because it's better.** Tides compared well with its competitors on calm, privacy and depth. It didn't matter: people never found it, and the ones who did didn't come back.
+## Stack
 
-**Start with less.** The first plan was three screens and one question: do people come back on day 2, day 7 and day 30? I shipped far more than that before I had the answer.
+| | |
+|---|---|
+| **Mobile** | Expo SDK 54, React Native 0.81, TypeScript |
+| **API** | Fastify, Prisma, PostgreSQL |
+| **Web and admin** | Next.js 16, Vite |
+| **AI** | OpenAI, a verifier model and moderation |
+| **Tooling** | Bun workspaces, EAS, Sentry, RevenueCat |
 
-**Know when there is no way out.** When the numbers said nobody was returning, another redesign wasn't going to fix it. Closing it and opening the code was the honest ending.
+<details>
+<summary><b>Technical notes</b></summary>
+<br>
 
-## What I learned building it
+- **Stores.** Published on Google Play with Expo and EAS. Apple rejected it under 3.1.2, 4.3(b) and 2.1(b), and the iOS app never went live.
+- **AI in production.** One reading per entry, a verifier, the cost of each call tracked, a written fallback when the provider fails, and self-harm screening first.
+- **Old app versions.** API changes are additive or version-gated, because people don't update.
+- **AI agents.** `CLAUDE.md` and `.claude/agents` hold the rules and the agents that wrote most of the code while I decided.
+- **History.** This is one snapshot of the final code. The private repository had 4,405 commits and 241 pull requests.
 
-- **Shipping to the stores with Expo and EAS.** Builds, signing, Play App Signing with Google Sign-In, store listings, the Play Data safety form and the App Store privacy labels.
-- **App Store review.** Apple rejected Tides under 3.1.2 (no Terms link for the subscription), 4.3(b) ("primarily features astrology") and 2.1(b). The 4.3(b) answer was a real product change: astrology became an optional layer, off by default. The iOS app never went live.
-- **Architecture.** A monorepo with an Expo app, a Fastify API with Prisma and PostgreSQL, a Next.js website, a Vite admin console, and shared packages for the ephemeris, statistics, translations and UI.
-- **AI in production.** One reading per entry, a second model that checks every claim against the person's own words before a reply is shown, the cost of each call tracked, a written fallback when the provider fails, and self-harm screening before any text reaches the model.
-- **Never break shipped clients.** People keep old app versions, so API responses are a contract. Changes are additive or version-gated. I learned it when narrowing one response field blanked part of the screen on every device, old and new.
-- **Working with AI agents.** `CLAUDE.md` and `.claude/agents` hold the rules and the specialised agents (full-stack, designer, astrologer, psychologist, legal, QA) that did most of the typing while I decided.
-- **Freedom to try ideas.** A deterministic sky-meaning layer that costs nothing per user, mood-and-weather statistics with false-discovery control, a share card rendered on the device so nothing leaves it.
+</details>
 
-## Why I made it
-
-I wanted an answer to a question I kept asking myself: why do I feel like this today? Tides started as a place to note the mood next to the sky it happened under (moon, light, weather) and became a journal that remembers your days and gives them back. I stopped to put my time into other products.
-
-## What Tides did
-
-- **Check-in.** A mood word and how strongly you felt it, plus free text up to 5,000 characters.
-- **The reading.** After each entry, an AI reading that connected it with your earlier days: a tension, a change, a recurrence, never a paraphrase. You could answer it, up to two turns.
-- **Memory.** Themes, people and places taken from your own words, shown on each entry and removable. They linked days together.
-- **Journal.** Past entries, anniversaries ("a year ago today…") and days under a similar sky.
-- **Awareness.** Observations about you, each with its evidence, and your last word: "Sounds like me" or "Not really".
-- **Astrology, optional.** A natal chart from its own ephemeris engine, transits and a weekly horoscope, only with a complete birth date, time and place.
-- **Patterns.** Statistics between mood and weather or moon, silent until there were enough entries to say something real.
-- **A weekly letter**, notifications with four separate opt-in triggers (all off by default), Android home-screen widgets and a share card.
-- **Three languages**, Spanish, Brazilian Portuguese and English, written natively rather than translated.
-- **Account and data.** Sign in with Apple or Google, an offline outbox, data export and account deletion.
-- **Tides+**, a RevenueCat subscription that stayed switched off: while Tides was small, everyone got everything for free.
-
-It never had streaks, badges, urgency or ads.
-
-## Repository
+<details>
+<summary><b>Repository and running it</b></summary>
+<br>
 
 ```
-apps/
-  mobile     Expo app (iOS + Android)
-  server     Fastify + Prisma + PostgreSQL: auth, sync, readings, patterns
-  admin      Vite admin console
-  web        Next.js website and the legal documents
-packages/
-  astro              ephemeris, charts, transits, moon
-  awareness-engine   observations about the person, with evidence
-  insights           insight catalogue and selection
-  patterns           mood and environment statistics
-  translations       i18n with a custom ${var} pipeline
-  styleguide, ui, react-kit, models, helpers, http-client, utils
+apps/       mobile · server · admin · web
+packages/   astro · awareness-engine · insights · patterns · translations · ui · styleguide · models
 ```
 
-The production servers are gone, so running it needs your own keys. Each app has an `.env.example`.
+The production servers are gone, so you need your own keys. Each app has an `.env.example`.
 
 ```bash
 bun install
-bun run dev            # postgres, server and mobile together
-bun run typecheck
-bun run db:migrate
+bun run dev
 ```
 
-Built with Bun, Docker, Expo SDK 54, React Native 0.81, Fastify 4, Prisma 5 and Next.js 16.
+</details>
 
 ## License
 
-The code is under the [MIT License](LICENSE). The bundled fonts, Cormorant Garamond and DM Sans, are under the [SIL Open Font License 1.1](OFL.txt).
+The code is under the [MIT License](LICENSE). The fonts, Cormorant Garamond and DM Sans, are under the [SIL Open Font License](OFL.txt).
