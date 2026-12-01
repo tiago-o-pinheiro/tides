@@ -33,7 +33,7 @@
 
 ## What it did
 
-| | |
+| Part | What it did |
 |---|---|
 | **Write** | A mood word and a few lines about your day. |
 | **Reading** | An AI reading links the entry with earlier days. A second model checks every claim against your own words. |
@@ -43,7 +43,7 @@
 
 ## Stack
 
-| | |
+| Layer | Built with |
 |---|---|
 | **Mobile** | Expo SDK 54, React Native 0.81, TypeScript |
 | **API** | Fastify, Prisma, PostgreSQL |
