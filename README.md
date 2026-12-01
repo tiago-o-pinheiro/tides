@@ -1,6 +1,6 @@
 # Tides
 
-Tides was a private journal app. You wrote how your day felt, and an AI reading connected it with what you had written on earlier days. I designed and built it on my own between April and November 2026, published it on Google Play, and closed it in December 2026.
+Tides was a private journal app. You wrote how your day felt, and an AI reading connected it with what you had written on earlier days. I designed and built it on my own between February and November 2026, published it on Google Play, and closed it in December 2026.
 
 I'm opening the code because the project ended, and what it taught me is worth more in public than in a private repository. This is a single snapshot of the final code: the private repository had 4,405 commits and 241 pull requests.
 
