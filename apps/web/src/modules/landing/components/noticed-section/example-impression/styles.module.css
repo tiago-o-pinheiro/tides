@@ -1,0 +1,50 @@
+.impression {
+  display: grid;
+  gap: var(--s3);
+  padding: var(--s5);
+  border-radius: var(--r-card);
+  background: var(--surface-raised);
+  border-top: 1px solid var(--surface-edge);
+}
+
+.label {
+  font-family: var(--sans-medium);
+  font-weight: 500;
+  font-size: var(--fs-eyebrow);
+  line-height: var(--lh-eyebrow);
+  color: var(--ink-tertiary-on-card);
+}
+
+.statement {
+  font-family: var(--serif-italic);
+  font-style: italic;
+  font-size: var(--fs-impression);
+  line-height: var(--lh-impression);
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.evidence {
+  font-size: var(--fs-small);
+  line-height: var(--lh-small);
+  color: var(--ink-tertiary-on-card);
+}
+
+.answers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  height: var(--s7);
+  padding-inline: var(--s3);
+  border-radius: var(--s2);
+  background: var(--surface-chip);
+  font-size: var(--fs-label);
+  line-height: var(--lh-label);
+  color: var(--ink-secondary);
+  cursor: default;
+}

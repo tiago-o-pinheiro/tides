@@ -1,0 +1,29 @@
+.chart-frame {
+  position: relative;
+  inline-size: 100%;
+  min-inline-size: 0;
+  block-size: var(--chart-height);
+}
+
+.chart-frame--short {
+  block-size: var(--chart-height-short);
+}
+
+.chart-frame--tall {
+  block-size: var(--chart-height-tall);
+}
+
+.chart-frame--fill {
+  flex: 1 1 auto;
+  block-size: auto;
+  min-block-size: var(--chart-height);
+}
+
+.chart-frame .recharts-text {
+  font-family: var(--font-sans);
+}
+
+.chart-frame .recharts-surface:focus,
+.chart-frame .recharts-wrapper:focus {
+  outline: none;
+}

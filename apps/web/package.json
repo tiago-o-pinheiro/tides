@@ -1,0 +1,30 @@
+{
+  "name": "@tides/web",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --port ${PORT:-4174}",
+    "build": "next build",
+    "start": "node .next/standalone/apps/web/server.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@tides/styleguide": "workspace:*",
+    "@tides/translations": "workspace:*",
+    "@tides/utils": "workspace:*",
+    "marked": "^18.0.7",
+    "next": "^16.2.12",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "typescript": "^5.5.0",
+    "vitest": "^4.1.5"
+  }
+}

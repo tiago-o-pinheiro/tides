@@ -1,0 +1,45 @@
+.free,
+.flush {
+  width: 300px;
+  max-width: 82vw;
+  overflow: hidden;
+  border: 1px solid var(--hairline);
+  background: var(--surface-raised);
+}
+
+.free {
+  border-radius: var(--r-large);
+  box-shadow: var(--shot-shadow);
+}
+
+.flush {
+  width: 260px;
+  max-width: 100%;
+  border-radius: var(--r-large) var(--r-large) 0 0;
+  border-bottom: 0;
+}
+
+.image {
+  width: 100%;
+  height: auto;
+}
+
+@media (min-width: 48em) {
+  .free {
+    width: 340px;
+  }
+
+  .flush {
+    width: 300px;
+  }
+}
+
+@media (min-width: 64em) {
+  .free {
+    width: 360px;
+  }
+
+  .flush {
+    width: 320px;
+  }
+}

@@ -1,0 +1,8 @@
+.attention-mark {
+  display: inline-block;
+  flex: none;
+  inline-size: var(--dot-attention);
+  block-size: var(--dot-attention);
+  background: var(--attention);
+  transform: rotate(45deg);
+}

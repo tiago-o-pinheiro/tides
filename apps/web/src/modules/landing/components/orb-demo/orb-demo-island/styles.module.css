@@ -1,0 +1,30 @@
+.island {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stage {
+  position: relative;
+}
+
+.eyebrow {
+  margin-block-start: var(--s7);
+  font-family: var(--sans-medium);
+  font-weight: 500;
+  font-size: var(--fs-eyebrow);
+  line-height: var(--lh-eyebrow);
+  color: var(--ink-secondary);
+}
+
+.word {
+  margin-block: var(--s1) var(--s3);
+  font-family: var(--serif-italic);
+  font-style: italic;
+  font-weight: 400;
+  font-size: var(--fs-dial-word);
+  line-height: var(--lh-dial-word);
+  letter-spacing: var(--track-dial-word);
+  color: var(--ink);
+  text-align: center;
+}

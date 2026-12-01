@@ -1,0 +1,6 @@
+@media (min-width: 64em) {
+  .heading {
+    position: sticky;
+    top: calc(var(--header-h) + var(--s8));
+  }
+}

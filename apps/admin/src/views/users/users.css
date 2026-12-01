@@ -1,0 +1,5 @@
+.users__footnote {
+  max-inline-size: var(--measure-note);
+  margin: var(--space-5) 0 0;
+  color: var(--ink-3);
+}

@@ -1,0 +1,8 @@
+.section {
+  position: relative;
+  scroll-margin-top: var(--anchor-clearance);
+}
+
+.spaced {
+  padding-block: var(--section-gap) 0;
+}

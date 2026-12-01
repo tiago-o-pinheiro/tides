@@ -1,0 +1,7 @@
+.flag-table__value {
+  inline-size: var(--flag-value-col);
+}
+
+.flag-table__source {
+  inline-size: var(--flag-source-col);
+}

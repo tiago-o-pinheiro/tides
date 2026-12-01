@@ -1,0 +1,40 @@
+.skeleton {
+  display: block;
+  border-radius: var(--skeleton-radius);
+  background-color: var(--shimmer-low);
+  animation: tides-shimmer var(--duration-shimmer) var(--ease-out) infinite;
+}
+
+.skeleton--stat-value {
+  inline-size: var(--skeleton-stat-width);
+  block-size: var(--skeleton-stat-height);
+}
+
+.skeleton--plate-stat-value {
+  inline-size: var(--skeleton-plate-stat-width);
+  block-size: var(--skeleton-plate-stat-height);
+}
+
+.skeleton--stat-sub {
+  inline-size: var(--skeleton-sub-width);
+  max-inline-size: 100%;
+  block-size: var(--skeleton-line-height);
+}
+
+.skeleton--line,
+.skeleton--line-short,
+.skeleton--line-long {
+  block-size: var(--skeleton-line-height);
+}
+
+.skeleton--line {
+  inline-size: 60%;
+}
+
+.skeleton--line-short {
+  inline-size: 32%;
+}
+
+.skeleton--line-long {
+  inline-size: 84%;
+}

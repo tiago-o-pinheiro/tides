@@ -1,0 +1,24 @@
+.setting-cell {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-inline-size: var(--measure-cell-note);
+  max-inline-size: var(--measure-note);
+  padding-block: var(--space-2);
+  white-space: normal;
+}
+
+.setting-cell__env {
+  font: var(--type-row-header);
+  color: var(--ink);
+}
+
+.setting-cell__meaning {
+  font: var(--type-panel-subtitle);
+  color: var(--ink-2);
+}
+
+.setting-cell__note {
+  font: var(--type-meta);
+  color: var(--ink-2);
+}

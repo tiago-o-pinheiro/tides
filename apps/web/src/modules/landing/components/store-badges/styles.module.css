@@ -1,0 +1,12 @@
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s4) var(--s5);
+}
+
+.pending {
+  font-size: var(--fs-small);
+  line-height: var(--lh-small);
+  color: var(--ink-secondary);
+}

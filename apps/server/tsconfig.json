@@ -1,0 +1,15 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "types": ["node"],
+    "outDir": "dist",
+    // No rootDir: cross-package source imports (e.g. `@tides/translations`)
+    // resolve via tsconfig.base paths to files outside apps/server/src. Bun
+    // executes TS directly, so we never emit; rootDir would only restrict
+    // typecheck scope and reject those imports.
+    "noEmit": true
+  },
+  "include": ["src/**/*"]
+}

@@ -1,0 +1,28 @@
+.view-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-4) var(--space-8);
+  margin-block-end: var(--gap-header);
+}
+
+.view-header__titles {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-inline-size: 0;
+}
+
+.view-header__slot {
+  min-inline-size: 0;
+  max-inline-size: var(--measure-note);
+  font: var(--type-panel-subtitle);
+  color: var(--ink-3);
+}
+
+@media (min-width: 1024px) {
+  .view-header__slot {
+    text-align: end;
+  }
+}

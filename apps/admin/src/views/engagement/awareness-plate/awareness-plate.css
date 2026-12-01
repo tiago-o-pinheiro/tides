@@ -1,0 +1,18 @@
+.awareness-plate {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--gap-stats-block) var(--gap-plates);
+  min-inline-size: 0;
+}
+
+.awareness-plate__column {
+  display: flex;
+  flex: var(--flex-narrow);
+  flex-direction: column;
+  gap: var(--space-3);
+  min-inline-size: 0;
+}
+
+.awareness-plate__column > .t-stat-label {
+  margin: 0;
+}

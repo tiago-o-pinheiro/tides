@@ -1,0 +1,29 @@
+.title {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(32px, 2rem + 1vw, 44px);
+  line-height: 1.2;
+  color: var(--ink);
+  scroll-margin-block-start: var(--anchor-clearance);
+}
+
+.colophon {
+  margin-block-start: var(--s6);
+  font-family: var(--sans);
+  font-size: 13px;
+  line-height: 20px;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-secondary);
+}
+
+.englishOnly {
+  margin-block-start: var(--s3);
+  font-family: var(--sans);
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--ink-secondary);
+}
+
+.prose {
+  margin-block-start: var(--s13);
+}

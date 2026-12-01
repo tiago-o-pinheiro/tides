@@ -1,0 +1,9 @@
+.sky-layer-heading {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.sky-layer-heading > .t-subheading {
+  margin: 0;
+}

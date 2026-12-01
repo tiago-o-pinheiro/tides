@@ -1,0 +1,7 @@
+.growth__side {
+  display: flex;
+  flex: var(--flex-narrow);
+  flex-direction: column;
+  gap: var(--gap-plates);
+  min-inline-size: 0;
+}

@@ -1,0 +1,12 @@
+.activation-plate .category-bars {
+  gap: var(--space-4);
+}
+
+.activation-plate .category-bars__row {
+  grid-template-columns: var(--activation-label-width) minmax(0, 1fr) var(--hbar-value-width);
+}
+
+.activation-plate__drop {
+  font-weight: 500;
+  color: var(--ink);
+}

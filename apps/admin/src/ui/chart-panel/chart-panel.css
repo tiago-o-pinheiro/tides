@@ -1,0 +1,107 @@
+.chart-ghost--chart {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  block-size: var(--chart-height);
+  background-image: linear-gradient(to bottom, var(--ghost) var(--hairline), transparent var(--hairline));
+  background-size: 100% 25%;
+  border-block-end: var(--hairline) solid var(--ghost-baseline);
+}
+
+.chart-ghost--chart.chart-frame--short {
+  block-size: var(--chart-height-short);
+}
+
+.chart-ghost--chart.chart-frame--tall {
+  block-size: var(--chart-height-tall);
+}
+
+.chart-ghost--chart.chart-frame--fill {
+  flex: 1 1 auto;
+  block-size: auto;
+  min-block-size: var(--chart-height);
+}
+
+.chart-ghost__bars {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-3);
+  inline-size: 100%;
+  block-size: 70%;
+  padding-inline: var(--space-8) var(--space-2);
+}
+
+.chart-ghost__bar {
+  flex: 1 1 0;
+  border-radius: var(--swatch-radius) var(--swatch-radius) 0 0;
+  background: var(--ghost);
+}
+
+.chart-ghost__bar:nth-child(3n + 1) {
+  block-size: 42%;
+}
+
+.chart-ghost__bar:nth-child(3n + 2) {
+  block-size: 68%;
+}
+
+.chart-ghost__bar:nth-child(3n) {
+  block-size: 54%;
+}
+
+.chart-ghost--lines {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding-block: var(--space-2);
+}
+
+.chart-panel__body {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-inline-size: 0;
+}
+
+.chart-panel__message {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-block-size: var(--chart-height-short);
+  text-align: center;
+}
+
+.chart-panel__message--chart {
+  min-block-size: var(--chart-height);
+  border-block-end: var(--hairline) solid var(--baseline);
+}
+
+.chart-panel__message--short {
+  min-block-size: var(--chart-height-short);
+}
+
+.chart-panel__message--tall {
+  min-block-size: var(--chart-height-tall);
+}
+
+.chart-panel__message--fill {
+  flex: 1 1 auto;
+}
+
+.chart-panel__lead {
+  margin-block-end: var(--space-5);
+}
+
+.chart-panel__message-text {
+  max-inline-size: var(--measure-note);
+  margin: 0;
+  font: var(--type-body);
+  color: var(--ink-2);
+}
+
+.chart-panel__footer {
+  margin-block-start: var(--space-4);
+}

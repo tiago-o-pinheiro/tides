@@ -1,0 +1,30 @@
+@media (max-width: 1023.98px) {
+  .overview__instruments {
+    display: contents;
+  }
+
+  .overview__instruments > * {
+    flex: none;
+    order: 4;
+  }
+
+  .overview__instruments > :has(.attention-plate) {
+    order: 1;
+  }
+
+  .overview__reading {
+    order: 2;
+  }
+
+  .overview > .stat-row {
+    order: 3;
+  }
+
+  .overview__weeks {
+    order: 5;
+  }
+
+  .overview__footer {
+    order: 6;
+  }
+}

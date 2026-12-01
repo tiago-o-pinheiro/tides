@@ -1,0 +1,47 @@
+.filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  min-inline-size: 0;
+}
+
+.filter-chips__chip {
+  flex: none;
+  block-size: var(--control-height);
+  padding-inline: var(--space-3);
+  border: var(--hairline) solid var(--rule-strong);
+  border-radius: var(--control-height);
+  background: none;
+  font: var(--type-control);
+  color: var(--ink-2);
+  white-space: nowrap;
+  transition:
+    color var(--duration-hover) var(--ease-out),
+    background-color var(--duration-hover) var(--ease-out),
+    border-color var(--duration-hover) var(--ease-out);
+}
+
+.filter-chips__chip:hover {
+  color: var(--ink);
+}
+
+.filter-chips__chip[aria-pressed='true'] {
+  border-color: transparent;
+  background: var(--sage-wash);
+  color: var(--ink);
+}
+
+@media (max-width: 1023.98px) {
+  .filter-chips {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    margin-inline: calc(var(--phone-pad-left) * -1) calc(var(--phone-pad-right) * -1);
+    padding-inline: var(--phone-pad-left) var(--phone-pad-right);
+    scrollbar-width: none;
+  }
+
+  .filter-chips__chip {
+    block-size: var(--touch-min);
+    border-radius: var(--touch-min);
+  }
+}

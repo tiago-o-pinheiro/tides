@@ -1,0 +1,12 @@
+.pill {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  block-size: var(--pill-height);
+  padding-inline: var(--space-2);
+  border: var(--hairline) dashed var(--pill-border);
+  border-radius: var(--pill-height);
+  font: var(--type-pill);
+  color: var(--ink-2);
+  white-space: nowrap;
+}

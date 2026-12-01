@@ -1,0 +1,75 @@
+.mood-sign {
+  position: relative;
+  min-inline-size: 0;
+  overflow-x: auto;
+}
+
+.mood-sign__table {
+  inline-size: 100%;
+  min-inline-size: calc(
+    var(--cohort-label-width) + var(--cohort-size-width) + var(--moods) * var(--sign-cell-min)
+  );
+  border-collapse: separate;
+  border-spacing: var(--cohort-gap);
+  font: var(--type-cell);
+  table-layout: fixed;
+}
+
+.mood-sign__header {
+  padding: var(--space-1) var(--space-2);
+  font: var(--type-table-header);
+  color: var(--ink-3);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.mood-sign__label {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 1;
+  inline-size: var(--cohort-label-width);
+  padding-inline: 0 var(--space-2);
+  background: var(--plate);
+  font: var(--type-cell);
+  color: var(--ink);
+  text-align: start;
+  white-space: nowrap;
+}
+
+.mood-sign__header.mood-sign__label {
+  font: var(--type-table-header);
+  color: var(--ink-3);
+}
+
+.mood-sign__people {
+  inline-size: var(--cohort-size-width);
+  padding-inline-end: var(--space-2);
+  color: var(--ink-2);
+  text-align: end;
+}
+
+.mood-sign__header.mood-sign__people {
+  text-align: end;
+}
+
+.mood-sign__cell {
+  block-size: var(--cohort-cell-height);
+  padding: 0 var(--space-1);
+  border-radius: var(--swatch-radius);
+  background: color-mix(in srgb, var(--tone) calc(var(--alpha) * 100%), transparent);
+  color: var(--ink);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.mood-sign__note {
+  block-size: var(--cohort-cell-height);
+  padding: 0 var(--space-3);
+  border-radius: var(--swatch-radius);
+  font: var(--type-meta);
+  color: var(--ink-3);
+}
+
+.mood-sign__note--hidden {
+  background-image: var(--hatch);
+}

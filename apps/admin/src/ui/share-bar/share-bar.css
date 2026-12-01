@@ -1,0 +1,30 @@
+.share-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  inline-size: 100%;
+  min-inline-size: 0;
+}
+
+.share-bar__track {
+  position: relative;
+  flex: 1 1 auto;
+  min-inline-size: var(--share-track-min);
+  block-size: var(--hbar-height);
+}
+
+.share-bar__fill {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 0;
+  inline-size: calc(var(--share) * 100%);
+  border-radius: 0 var(--swatch-radius) var(--swatch-radius) 0;
+  background: var(--tone);
+}
+
+.share-bar__value {
+  flex: none;
+  min-inline-size: var(--share-value-min);
+  text-align: end;
+  white-space: nowrap;
+}

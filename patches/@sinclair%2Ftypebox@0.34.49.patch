@@ -1,0 +1,16 @@
+diff --git a/build/esm/type/object/object.mjs b/build/esm/type/object/object.mjs
+index 1730d52f1876779a84f69fac118d6d45052ae28f..fec1048fb0c4bfd94f8584c59e9ba83d9322b5b6 100644
+--- a/build/esm/type/object/object.mjs
++++ b/build/esm/type/object/object.mjs
+@@ -15,4 +15,10 @@ function _Object(properties, options) {
+     return CreateType(schema, options);
+ }
+ /** `[Json]` Creates an Object type */
+-export var Object = _Object;
++// PATCHED (Tides): `export var Object = _Object` declares a module-scope `var Object`
++// that shadows the global. Expo Metro's live-bindings import/export transform keeps that
++// hoisted `var` and emits an `Object.defineProperty(exports, ...)` prologue in the same
++// scope, which then reads `defineProperty` of `undefined` and crashes the bundle at first
++// evaluation in release/Hermes builds (app hangs on splash). Re-exporting the binding
++// under an alias produces no module-scope `Object` declaration.
++export { _Object as Object };

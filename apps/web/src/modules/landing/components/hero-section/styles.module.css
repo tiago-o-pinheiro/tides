@@ -1,0 +1,62 @@
+.hero {
+  padding-block: clamp(40px, 7vw, 96px) clamp(56px, 8vw, 112px);
+  background: radial-gradient(140% 60% at 50% 0%, var(--glow-evening) 0%, var(--glow-evening-clear) 70%);
+}
+
+.title {
+  max-width: 16ch;
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: var(--fs-display);
+  line-height: var(--lh-display);
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  text-wrap: balance;
+  --enter-delay: 0ms;
+}
+
+.sub {
+  margin-block-start: var(--s6);
+  max-width: 46ch;
+  font-size: var(--fs-lead);
+  line-height: var(--lh-lead);
+  color: var(--ink-secondary);
+  text-wrap: pretty;
+  --enter-delay: 60ms;
+}
+
+.badges {
+  margin-block-start: var(--s8);
+  --enter-delay: 120ms;
+}
+
+.facts {
+  display: grid;
+  gap: var(--s1);
+  margin-block-start: var(--s4);
+  font-size: var(--fs-label);
+  line-height: var(--lh-label);
+  color: var(--ink-secondary);
+  --enter-delay: 120ms;
+}
+
+.orb {
+  width: 100%;
+  --enter-delay: 180ms;
+}
+
+@media (min-width: 48em) {
+  .badges {
+    margin-block-start: var(--s10);
+  }
+
+  .facts {
+    margin-block-start: var(--s5);
+  }
+}
+
+@media (min-width: 64em) {
+  .hero {
+    background: radial-gradient(120% 80% at 50% 0%, var(--glow-evening) 0%, var(--glow-evening-clear) 70%);
+  }
+}

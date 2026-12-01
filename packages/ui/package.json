@@ -1,0 +1,53 @@
+{
+  "name": "@tides/ui",
+  "private": true,
+  "version": "0.0.0",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./animation/resumable-breath-loop": "./src/animation/resumable-breath-loop.ts",
+    "./components/button": "./src/components/button/index.ts",
+    "./components/button/shell": "./src/components/button/button-shell.ts",
+    "./components/stepper": "./src/components/stepper/index.ts",
+    "./hooks/use-breath": "./src/hooks/use-breath.ts",
+    "./hooks/use-control-scale": "./src/hooks/use-control-scale.ts",
+    "./hooks/use-platform-feature": "./src/hooks/use-platform-feature.ts",
+    "./hooks/use-reduce-motion": "./src/hooks/use-reduce-motion.ts",
+    "./theme": "./src/theme.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit && bun scripts/check-ui-boundaries.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@tides/helpers": "workspace:*",
+    "@tides/models": "workspace:*",
+    "@tides/react-kit": "workspace:*",
+    "@tides/styleguide": "workspace:*",
+    "@tides/utils": "workspace:*"
+  },
+  "peerDependencies": {
+    "@react-native-masked-view/masked-view": ">=0.3.2",
+    "expo-haptics": ">=15.0.0",
+    "expo-linear-gradient": ">=15.0.0",
+    "react": ">=19.0.0",
+    "react-native": ">=0.81.0",
+    "react-native-reanimated": "~4.1.1",
+    "react-native-svg": ">=15.12.0"
+  },
+  "devDependencies": {
+    "@react-native-masked-view/masked-view": "0.3.2",
+    "@types/react": "~19.1.10",
+    "@types/react-test-renderer": "^19",
+    "expo-haptics": "~15.0.8",
+    "expo-linear-gradient": "15.0.8",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-reanimated": "~4.1.1",
+    "react-native-svg": "15.12.1",
+    "react-test-renderer": "19.1.0",
+    "typescript": "^5.5.0",
+    "vitest": "^4.1.5"
+  }
+}

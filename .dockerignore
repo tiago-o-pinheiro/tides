@@ -1,0 +1,8 @@
+**/node_modules
+.git
+**/*.log
+.DS_Store
+# Exclude the mobile app source from the server build context, but keep the
+# manifest so bun's frozen lockfile can validate the full workspace graph.
+apps/mobile
+!apps/mobile/package.json

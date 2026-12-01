@@ -1,0 +1,14 @@
+.error-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  min-block-size: 100dvh;
+  padding: var(--space-8);
+  text-align: center;
+}
+
+.error-screen__detail {
+  max-inline-size: var(--measure-note);
+}

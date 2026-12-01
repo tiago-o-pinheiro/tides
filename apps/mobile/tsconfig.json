@@ -1,0 +1,22 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-native",
+    "paths": {
+      "@tides/models": ["../../packages/models/src/index.ts"],
+      "@tides/utils": ["../../packages/utils/src/index.ts"],
+      "@tides/helpers": ["../../packages/helpers/src/index.ts"],
+      "@tides/http-client": ["../../packages/http-client/src/index.ts"],
+      "@tides/react-kit": ["../../packages/react-kit/src/index.ts"],
+      "@tides/ui": ["../../packages/ui/src/index.ts"],
+      "@tides/styleguide": ["../../packages/styleguide/src/index.ts"],
+      "@tides/translations": ["../../packages/translations/src/index.ts"],
+      "@tides/astro": ["../../packages/astro/src/index.ts"],
+      "@tides/insights": ["../../packages/insights/src/index.ts"],
+      "@tides/patterns": ["../../packages/patterns/src/index.ts"],
+      "@tides/awareness-engine": ["../../packages/awareness-engine/src/index.ts"],
+      "expo-file-system/legacy": ["node_modules/expo-file-system/build/legacy/index.d.ts"]
+    }
+  },
+  "include": ["src/**/*", "scripts/**/*", "index.ts", "app.json"]
+}

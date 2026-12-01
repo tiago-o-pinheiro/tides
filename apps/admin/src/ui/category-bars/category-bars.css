@@ -1,0 +1,58 @@
+.category-bars {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.category-bars__row {
+  display: grid;
+  grid-template-columns: var(--hbar-label-width) minmax(0, 1fr) var(--hbar-value-width);
+  align-items: center;
+  column-gap: var(--space-3);
+  min-inline-size: 0;
+  font: var(--type-cell);
+  color: var(--ink-2);
+}
+
+.category-bars__label {
+  min-inline-size: 0;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.category-bars__track {
+  position: relative;
+  display: block;
+  block-size: var(--hbar-height);
+}
+
+.category-bars__fill {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 0;
+  inline-size: calc(var(--fill) * 100%);
+  border-radius: 0 var(--swatch-radius) var(--swatch-radius) 0;
+  background: var(--tone);
+}
+
+.category-bars__tick {
+  position: absolute;
+  inset-block: calc(var(--space-1) * -1);
+  inset-inline-start: calc(var(--fill) * 100%);
+  inline-size: var(--hairline);
+  background: var(--ink);
+}
+
+.category-bars__value {
+  text-align: end;
+  white-space: nowrap;
+}
+
+.category-bars__note {
+  grid-column: 2 / -1;
+  font: var(--type-meta);
+  color: var(--ink-3);
+}

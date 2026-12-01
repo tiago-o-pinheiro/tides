@@ -1,0 +1,58 @@
+.group {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.track {
+  position: relative;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.cell {
+  position: absolute;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.cell:has(input:focus-visible) {
+  outline: 2px solid var(--sage-ink);
+  outline-offset: -4px;
+}
+
+.halo {
+  position: absolute;
+  border-radius: 50%;
+  transition: opacity var(--d-normal) var(--ease-decel);
+}
+
+.dot {
+  position: relative;
+  border-radius: 50%;
+  transition:
+    opacity var(--d-normal) var(--ease-decel),
+    transform var(--d-normal) var(--ease-decel);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .halo,
+  .dot {
+    transition: none;
+  }
+}

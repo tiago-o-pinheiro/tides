@@ -1,0 +1,28 @@
+.text {
+  padding: var(--s7) var(--s6) 0;
+}
+
+.screen {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  align-self: stretch;
+  padding-block-start: var(--s7);
+}
+
+@media (min-width: 56.25em) {
+  .text {
+    align-self: center;
+    padding: var(--s8);
+  }
+
+  .screen {
+    padding-block-start: var(--s14);
+  }
+}
+
+@media (min-width: 64em) {
+  .text {
+    padding: var(--s16);
+  }
+}

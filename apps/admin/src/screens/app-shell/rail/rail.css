@@ -1,0 +1,88 @@
+.rail {
+  position: sticky;
+  inset-block-start: 0;
+  display: flex;
+  flex: 0 0 var(--rail-width);
+  flex-direction: column;
+  gap: var(--space-6);
+  align-self: flex-start;
+  inline-size: var(--rail-width);
+  block-size: 100dvh;
+  padding: 0 var(--space-4) var(--space-6);
+  overflow-y: auto;
+}
+
+.rail__brand {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--space-3);
+  block-size: var(--topbar-height);
+  padding-inline: var(--space-3);
+  color: var(--ink);
+}
+
+.rail__brand-name {
+  font: var(--type-brand);
+}
+
+.rail__group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.rail__group-label {
+  margin: 0;
+  padding-inline: var(--space-3);
+  padding-block-end: var(--space-1);
+  font: var(--type-group-label);
+  color: var(--ink-3);
+}
+
+.rail__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--control-gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rail__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-block-size: var(--rail-item-min);
+  padding-inline: var(--space-3);
+  border-radius: var(--control-radius);
+  font: var(--type-nav);
+  color: var(--ink-2);
+  text-decoration: none;
+  transition:
+    color var(--duration-hover) var(--ease-out),
+    background-color var(--duration-hover) var(--ease-out);
+}
+
+.rail__item:hover {
+  color: var(--ink);
+}
+
+.rail__item[aria-current='page'] {
+  background: var(--sage-wash);
+  color: var(--ink);
+}
+
+.rail__item-label {
+  flex: 1 1 auto;
+  min-inline-size: 0;
+}
+
+.rail__foot {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-1);
+  margin-block-start: auto;
+  padding-inline: var(--space-3);
+}

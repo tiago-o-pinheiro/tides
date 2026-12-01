@@ -1,0 +1,26 @@
+.text-button {
+  display: inline-flex;
+  align-items: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: var(--type-control);
+  color: var(--sage-ink);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  transition: color var(--duration-hover) var(--ease-out);
+}
+
+.text-button:hover:not(:disabled) {
+  color: var(--ink);
+}
+
+.text-button:disabled {
+  color: var(--ink-4);
+}
+
+@media (max-width: 1023.98px) {
+  .text-button {
+    min-block-size: var(--touch-min);
+  }
+}

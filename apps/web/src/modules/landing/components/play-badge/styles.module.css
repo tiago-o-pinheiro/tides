@@ -1,0 +1,41 @@
+.slot {
+  display: inline-flex;
+  justify-content: flex-start;
+}
+
+.store {
+  display: inline-block;
+  border-radius: var(--r-inline);
+}
+
+.store:focus-visible {
+  outline-offset: 14px;
+}
+
+.badge {
+  height: calc(48px * var(--badge-canvas-scale));
+  width: auto;
+  transition: filter var(--d-normal) var(--ease-decel);
+}
+
+@media (min-width: 48em) {
+  .badge {
+    height: calc(56px * var(--badge-canvas-scale));
+  }
+}
+
+@media (hover: hover) {
+  .store:hover .badge {
+    filter: brightness(1.08);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .store {
+    transition: transform var(--d-fast) var(--ease-decel);
+  }
+
+  .store:active {
+    transform: scale(var(--press-scale));
+  }
+}

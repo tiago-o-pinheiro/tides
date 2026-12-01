@@ -1,0 +1,39 @@
+{
+  "name": "tides-mobile",
+  "private": true,
+  "version": "0.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "typecheck": "bun run --filter '*' typecheck",
+    "dev": "docker compose up -d postgres && (docker compose stop server > /dev/null 2>&1 || true) && concurrently --names \"server,mobile\" --prefix-colors \"blue,magenta\" --kill-others-on-fail \"bun run dev:server\" \"bun run dev:mobile\"",
+    "dev:mobile": "bun --cwd apps/mobile start",
+    "dev:server": "bun --cwd apps/server dev",
+    "dev:admin": "bun --cwd apps/admin dev",
+    "dev:web": "bun --cwd apps/web dev",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down",
+    "docker:logs": "docker compose logs -f server",
+    "db:migrate": "docker compose exec server bun --cwd apps/server prisma migrate dev",
+    "db:studio": "docker compose exec server bun --cwd apps/server prisma studio",
+    "preflight:ios": "bun --cwd apps/mobile preflight:ios",
+    "android": "bun --cwd apps/mobile expo run:android",
+    "ios": "bun --cwd apps/mobile expo run:ios"
+  },
+  "dependencies": {
+    "expo": "~54.0.37",
+    "react": "19.1.0",
+    "react-native": "0.81.5"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "overrides": {
+    "expo-constants": "18.0.14"
+  },
+  "patchedDependencies": {
+    "@sinclair/typebox@0.34.49": "patches/@sinclair%2Ftypebox@0.34.49.patch"
+  }
+}

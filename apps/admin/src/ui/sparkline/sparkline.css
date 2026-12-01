@@ -1,0 +1,16 @@
+.sparkline {
+  display: block;
+  inline-size: var(--sparkline-width);
+  max-inline-size: 100%;
+  block-size: var(--sparkline-height);
+  overflow: visible;
+}
+
+.sparkline path {
+  fill: none;
+  stroke: var(--data-1);
+  stroke-width: var(--focus-ring-width);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}

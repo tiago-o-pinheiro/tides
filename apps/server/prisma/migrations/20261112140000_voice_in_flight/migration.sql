@@ -1,0 +1,5 @@
+-- AlterTable
+ALTER TABLE "VoiceGlobalDay" ADD COLUMN "inFlight" INTEGER NOT NULL DEFAULT 0;
+
+-- AlterTable
+ALTER TABLE "VoiceUsageDay" ADD COLUMN "inFlight" INTEGER NOT NULL DEFAULT 0;

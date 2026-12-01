@@ -1,0 +1,140 @@
+.cohort-grid {
+  position: relative;
+  min-inline-size: 0;
+  overflow-x: auto;
+}
+
+.cohort-grid__table {
+  inline-size: 100%;
+  min-inline-size: calc(
+    var(--cohort-label-width) + var(--cohort-size-width) + var(--weeks) * var(--cohort-cell-min)
+  );
+  border-collapse: separate;
+  border-spacing: var(--cohort-gap);
+  font: var(--type-cell);
+  table-layout: fixed;
+}
+
+.cohort-grid__header {
+  padding: var(--space-1) var(--space-2);
+  font: var(--type-table-header);
+  color: var(--ink-3);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.cohort-grid__label {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 1;
+  inline-size: var(--cohort-label-width);
+  padding-inline: 0 var(--space-2);
+  background: var(--plate);
+  font: var(--type-cell);
+  color: var(--ink);
+  text-align: start;
+  white-space: nowrap;
+}
+
+.cohort-grid__header.cohort-grid__label {
+  font: var(--type-table-header);
+  color: var(--ink-3);
+}
+
+.cohort-grid__label .pill {
+  margin-inline-start: var(--space-2);
+}
+
+.cohort-grid__label-text {
+  vertical-align: middle;
+}
+
+.cohort-grid__pooled .cohort-grid__label {
+  font: var(--type-row-header);
+}
+
+.cohort-grid__size {
+  inline-size: var(--cohort-size-width);
+  color: var(--ink-2);
+  text-align: end;
+  padding-inline-end: var(--space-2);
+}
+
+.cohort-grid__cell {
+  block-size: var(--cohort-cell-height);
+  padding: 0 var(--space-1);
+  border-radius: var(--swatch-radius);
+  color: var(--ink);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.cohort-grid__cell--counted {
+  box-shadow: inset 0 0 0 var(--hairline) var(--rule-strong);
+}
+
+.cohort-grid__count {
+  display: block;
+  font: var(--type-cell);
+  color: var(--ink);
+}
+
+.cohort-grid__pct {
+  display: block;
+  font: var(--type-meta);
+  color: var(--ink-3);
+}
+
+.cohort-grid__cell--level-1 {
+  background: var(--cohort-1);
+}
+
+.cohort-grid__cell--level-2 {
+  background: var(--cohort-2);
+}
+
+.cohort-grid__cell--level-3 {
+  background: var(--cohort-3);
+}
+
+.cohort-grid__cell--level-4 {
+  background: var(--cohort-4);
+}
+
+.cohort-grid__cell--level-5 {
+  background: var(--cohort-5);
+}
+
+.cohort-grid__cell--level-6 {
+  background: var(--cohort-6);
+}
+
+.cohort-grid__legend {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.cohort-grid__ramp {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font: var(--type-meta);
+  color: var(--ink-3);
+}
+
+.cohort-grid__band {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.cohort-grid__swatch {
+  display: inline-block;
+  inline-size: var(--swatch);
+  block-size: var(--swatch);
+  border-radius: var(--swatch-radius);
+}

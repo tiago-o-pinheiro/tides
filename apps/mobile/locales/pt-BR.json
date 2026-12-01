@@ -1,0 +1,10 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "O Tides usa a sua localização para saber o nome da sua cidade, ler o tempo e o céu ao seu redor e guardar mais ou menos onde cada registro foi escrito.",
+    "NSHealthUpdateUsageDescription": "O Tides guarda no app Saúde o humor que você escolhe a cada dia, para que você possa vê-lo junto com seus outros dados de saúde. O que você escreve nunca é guardado lá.",
+    "NSHealthShareUsageDescription": "O Tides não lê dados do app Saúde; só guarda o humor que você escolhe se você ativar essa opção nas configurações do Tides.",
+    "CFBundleDisplayName": "Tides Diário",
+    "CFBundleName": "Tides Diário",
+    "NSMicrophoneUsageDescription": "O Tides usa o microfone para você falar seu registro em vez de digitar. A gravação é enviada à OpenAI para ser transcrita. O Tides não guarda a gravação em seus servidores."
+  }
+}

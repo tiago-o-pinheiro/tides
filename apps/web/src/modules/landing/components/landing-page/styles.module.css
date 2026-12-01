@@ -1,0 +1,9 @@
+.page {
+  scroll-margin-top: var(--anchor-clearance);
+}
+
+.features {
+  display: grid;
+  gap: var(--plate-gap);
+  scroll-margin-top: var(--anchor-clearance);
+}

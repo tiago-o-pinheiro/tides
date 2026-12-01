@@ -1,0 +1,66 @@
+.orb {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  max-width: none;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.layer {
+  opacity: 0;
+  transition: opacity var(--d-settle) var(--ease-decel);
+}
+
+.on {
+  opacity: 1;
+}
+
+.glow {
+  opacity: var(--breath-glow-static);
+  animation: glow-breath var(--breath-cycle) var(--ease-breath) infinite;
+}
+
+.disc {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: disc-breath var(--breath-cycle) var(--ease-breath) infinite;
+}
+
+@keyframes glow-breath {
+  0%,
+  100% {
+    opacity: var(--breath-glow-min);
+  }
+
+  50% {
+    opacity: var(--breath-glow-max);
+  }
+}
+
+@keyframes disc-breath {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(var(--breath-disc-scale));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .layer {
+    transition: none;
+  }
+
+  .glow,
+  .disc {
+    animation: none !important;
+  }
+
+  .glow {
+    opacity: var(--breath-glow-static);
+  }
+}

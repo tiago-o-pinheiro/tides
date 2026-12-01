@@ -1,0 +1,17 @@
+.feature-cell {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-inline-size: var(--measure-cell-note);
+  white-space: normal;
+}
+
+.feature-cell__name {
+  color: var(--ink);
+}
+
+.feature-cell__note {
+  max-inline-size: var(--measure-note);
+  font: var(--type-meta);
+  color: var(--ink-3);
+}

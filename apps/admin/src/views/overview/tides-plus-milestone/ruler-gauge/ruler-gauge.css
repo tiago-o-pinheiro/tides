@@ -1,0 +1,69 @@
+.ruler-gauge {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-inline-size: 0;
+}
+
+.ruler-gauge__caption {
+  margin: 0;
+  color: var(--ink-2);
+}
+
+.ruler-gauge__scale {
+  position: relative;
+  block-size: var(--gauge-height);
+  margin-inline: var(--space-1);
+}
+
+.ruler-gauge__scale::before {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  inset-block-start: var(--gauge-marker-height);
+  block-size: var(--hairline);
+  background: var(--baseline);
+}
+
+.ruler-gauge__tick,
+.ruler-gauge__marker,
+.ruler-gauge__label {
+  position: absolute;
+  inset-inline-start: calc(var(--at) * 100%);
+  translate: -50% 0;
+}
+
+.ruler-gauge__tick {
+  inset-block-start: calc(var(--gauge-marker-height) - var(--gauge-tick-height));
+  inline-size: var(--hairline);
+  block-size: var(--gauge-tick-height);
+  background: var(--ink-4);
+}
+
+.ruler-gauge__tick--major {
+  inset-block-start: calc(var(--gauge-marker-height) - var(--gauge-tick-major-height));
+  block-size: var(--gauge-tick-major-height);
+  background: var(--ink-3);
+}
+
+.ruler-gauge__marker {
+  inset-block-start: 0;
+  inline-size: var(--gauge-marker-width);
+  block-size: var(--gauge-marker-height);
+  background: var(--ink);
+}
+
+.ruler-gauge__label {
+  inset-block-start: calc(var(--gauge-marker-height) + var(--space-2));
+  font: var(--type-meta);
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+
+.ruler-gauge__label[data-edge='start'] {
+  translate: 0 0;
+}
+
+.ruler-gauge__label[data-edge='end'] {
+  translate: -100% 0;
+}

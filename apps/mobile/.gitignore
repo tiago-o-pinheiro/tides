@@ -1,0 +1,9 @@
+# Local secrets — never committed.
+.env.local
+
+# EAS / local build artifacts. The CLI drops these in the workspace root;
+# they're large and reproducible, so they don't belong in git.
+build-*.apk
+build-*.aab
+*.apk
+*.aab

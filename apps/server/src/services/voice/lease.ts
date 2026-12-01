@@ -1,0 +1,8 @@
+export const LEASE_TTL_SECONDS = 600
+export const LOCK_TIMEOUT_MS = 2000
+export const PROVIDER_TIMEOUT_MS = 60_000
+export const SETTLEMENT_RETRY_DELAYS_MS: readonly number[] = [250, 1000, 3000]
+export const ADMISSION_ATTEMPTS = 2
+export const ADMISSION_LOCK_KEY = 7_412_001
+export const ADMISSION_LOCKS_PER_ATTEMPT = 3
+export const SETTLEMENT_LOCKS_PER_ATTEMPT = 3

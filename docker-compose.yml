@@ -1,0 +1,57 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: tides-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: tides
+      POSTGRES_PASSWORD: tides
+      POSTGRES_DB: tides
+    ports:
+      - "5479:5432"
+    volumes:
+      - tides-postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tides -d tides"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  server:
+    build:
+      context: .
+      dockerfile: apps/server/Dockerfile
+    container_name: tides-server
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    command: sh -c "bun --cwd apps/server prisma migrate deploy && bun --cwd apps/server dev"
+    env_file:
+      - apps/server/.env
+    environment:
+      # These five override / hardcode anything coming from env_file —
+      # in-container hostnames + ports must always be the docker-compose
+      # network ones, not the developer's localhost dev values.
+      DATABASE_URL: postgresql://tides:tides@postgres:5432/tides?schema=public&connection_limit=15&pool_timeout=20&connect_timeout=10
+      PORT: "8472"
+      HOST: "0.0.0.0"
+      PUBLIC_BASE_URL: ${PUBLIC_BASE_URL:-http://localhost:8472}
+      MAGIC_LINK_DEV_HOST: ${MAGIC_LINK_DEV_HOST:-}
+    ports:
+      - "8472:8472"
+    volumes:
+      - ./apps/server:/app/apps/server
+      - ./packages/models:/app/packages/models
+      - ./packages/astro:/app/packages/astro
+      - ./packages/helpers:/app/packages/helpers
+      - ./packages/insights:/app/packages/insights
+      - ./packages/patterns:/app/packages/patterns
+      - ./packages/awareness-engine:/app/packages/awareness-engine
+      - ./packages/utils:/app/packages/utils
+      - ./packages/translations:/app/packages/translations
+      # Prevent host node_modules from shadowing the image's
+      - /app/node_modules
+
+volumes:
+  tides-postgres-data:

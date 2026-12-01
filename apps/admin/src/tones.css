@@ -1,0 +1,17 @@
+.tone--data-1 { --tone: var(--data-1); }
+.tone--data-2 { --tone: var(--data-2); }
+.tone--data-3 { --tone: var(--data-3); }
+.tone--data-4 { --tone: var(--data-4); }
+.tone--data-5 { --tone: var(--data-5); }
+.tone--bar-1 { --tone: var(--bar-1); }
+.tone--bar-2 { --tone: var(--bar-2); }
+.tone--bar-3 { --tone: var(--bar-3); }
+.tone--bar-4 { --tone: var(--bar-4); }
+.tone--mood-bright { --tone: var(--mood-bright); }
+.tone--mood-at-ease { --tone: var(--mood-at-ease); }
+.tone--mood-okay { --tone: var(--mood-okay); }
+.tone--mood-restless { --tone: var(--mood-restless); }
+.tone--mood-sad { --tone: var(--mood-sad); }
+.tone--mood-unclassified { --tone: var(--mood-unclassified); }
+.tone--neutral { --tone: var(--neutral-part); }
+.tone--previous { --tone: var(--previous-period); }

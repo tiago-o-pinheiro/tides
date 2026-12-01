@@ -1,0 +1,44 @@
+.attention-plate {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-inline-size: 0;
+}
+
+.attention-plate__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.attention-plate__item {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: baseline;
+  column-gap: var(--space-3);
+  row-gap: var(--space-1);
+}
+
+.attention-plate__item > .attention-mark {
+  align-self: center;
+}
+
+.attention-plate__text {
+  margin: 0;
+  color: var(--ink);
+}
+
+.attention-plate__item > .text-button {
+  grid-column: 2;
+  justify-self: start;
+}
+
+.attention-plate__ghost {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}

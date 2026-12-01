@@ -1,0 +1,10 @@
+/* Widget gallery picker — OS locale, transcribed from the widget-and-share-card-spec §13. */
+"widget.name" = "O céu hoje";
+"widget.description" = "A lua e uma frase sobre o céu de hoje.";
+
+/* Composed accessibility label and tap hint — app-language, not OS locale.
+   Transcribed from packages/translations/src/pt-br.ts's widget.a11y.* entries;
+   ${var} interpolation becomes positional %@ format specifiers because
+   NSLocalizedString has no named-placeholder syntax. */
+"widget.a11y.label" = "%1$@, lua em %2$@. %3$@";
+"widget.a11y.tap-hint" = "Abre o Tides.";

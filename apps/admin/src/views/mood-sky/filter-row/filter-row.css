@@ -1,0 +1,25 @@
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-4) var(--space-6);
+  min-inline-size: 0;
+}
+
+.filter-row__basis {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  min-inline-size: 0;
+}
+
+.filter-row__label {
+  font: var(--type-meta);
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+
+.filter-row__window {
+  margin: 0;
+}

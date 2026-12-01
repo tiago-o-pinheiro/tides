@@ -1,0 +1,42 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ESNext", "DOM"],
+    "jsx": "react-native",
+    "allowJs": false,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitReturns": true,
+    "verbatimModuleSyntax": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "baseUrl": ".",
+    "paths": {
+      "@tides/models": ["packages/models/src/index.ts"],
+      "@tides/utils": ["packages/utils/src/index.ts"],
+      "@tides/helpers": ["packages/helpers/src/index.ts"],
+      "@tides/http-client": ["packages/http-client/src/index.ts"],
+      "@tides/react-kit": ["packages/react-kit/src/index.ts"],
+      "@tides/ui": ["packages/ui/src/index.ts"],
+      "@tides/styleguide": ["packages/styleguide/src/index.ts"],
+      "@tides/translations": ["packages/translations/src/index.ts"],
+      "@tides/astro": ["packages/astro/src/index.ts"],
+      "@tides/insights": ["packages/insights/src/index.ts"],
+      "@tides/patterns": ["packages/patterns/src/index.ts"],
+      "@tides/awareness-engine": ["packages/awareness-engine/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "**/dist", "**/build"]
+}

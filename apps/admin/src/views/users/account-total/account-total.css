@@ -1,0 +1,7 @@
+.account-total {
+  margin: 0;
+}
+
+.account-total__count {
+  color: var(--ink-2);
+}

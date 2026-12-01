@@ -1,0 +1,16 @@
+.section {
+  padding-block-end: var(--section-gap);
+}
+
+.inner {
+  display: grid;
+  gap: var(--s8);
+  justify-items: start;
+  padding: var(--s6);
+}
+
+@media (min-width: 37.5em) {
+  .inner {
+    padding: var(--s8);
+  }
+}

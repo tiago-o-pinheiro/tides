@@ -1,0 +1,26 @@
+.tides-plus-milestone {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  min-inline-size: 0;
+}
+
+.tides-plus-milestone__statement {
+  max-inline-size: var(--measure-reading);
+}
+
+.tides-plus-milestone__pace {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0;
+  color: var(--ink-2);
+}
+
+.tides-plus-milestone__ghost {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  padding-block: var(--space-2);
+}

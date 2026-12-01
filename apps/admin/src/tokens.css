@@ -1,0 +1,242 @@
+:root {
+  color-scheme: dark;
+
+  --canvas: #0f1519;
+  --plate: #161d22;
+  --plate-raised: #1c252b;
+
+  --ink: #ece8df;
+  --ink-body: rgba(236,232,223,0.8);
+  --ink-2: rgba(236,232,223,0.68);
+  --ink-3: rgba(236,232,223,0.52);
+  --ink-4: rgba(236,232,223,0.3);
+  --rule: rgba(236,232,223,0.07);
+  --rule-strong: rgba(236,232,223,0.12);
+  --baseline: rgba(236,232,223,0.3);
+  --pill-border: rgba(236,232,223,0.32);
+  --ghost: rgba(236,232,223,0.05);
+  --ghost-baseline: rgba(236,232,223,0.14);
+  --shimmer-low: rgba(236,232,223,0.04);
+  --shimmer-high: rgba(236,232,223,0.07);
+  --scrim: rgba(15,21,25,0.62);
+  --previous-period: rgba(236,232,223,0.2);
+  --cohort-line: rgba(236,232,223,0.22);
+  --average-line: rgba(236,232,223,0.8);
+  --chart-cursor: rgba(236,232,223,0.04);
+  --hatch-line: rgba(236,232,223,0.16);
+  --neutral-part: rgba(236,232,223,0.14);
+  --shadow-popover: 0 12px 32px rgba(0,0,0,0.36);
+
+  --sage: #8a9a91;
+  --sage-wash: rgba(138,154,145,0.16);
+  --sage-rest: rgba(138,154,145,0.34);
+  --sage-ink: #a7bbaf;
+
+  --data-1: #9db8a7;
+  --data-2: #e6c785;
+  --data-3: #6a8bb6;
+  --data-4: #ad8eab;
+  --data-5: #67737c;
+
+  --attention: #d99a6e;
+  --attention-wash: rgba(217,154,110,0.18);
+  --hatch: repeating-linear-gradient(135deg,rgba(236,232,223,0.16) 0 3px,transparent 3px 7px);
+
+  --cohort-1: #1a2421;
+  --cohort-2: #213029;
+  --cohort-3: #293e34;
+  --cohort-4: #324c3f;
+  --cohort-5: #3c5c4b;
+  --cohort-6: #476d58;
+
+  --bar-1: #4e785f;
+  --bar-2: #6f9580;
+  --bar-3: #94b4a0;
+  --bar-4: #c3d9ca;
+
+  --mood-bright: #caa45e;
+  --mood-at-ease: #7da691;
+  --mood-okay: #a8b1b9;
+  --mood-restless: #b07d57;
+  --mood-sad: #7b8a9a;
+  --mood-unclassified: rgba(236,232,223,0.3);
+
+  --ease-out: cubic-bezier(0.22,0.61,0.36,1);
+  --duration-hover: 120ms;
+  --duration-popover-in: 180ms;
+  --duration-popover-out: 120ms;
+  --duration-sheet-in: 260ms;
+  --duration-sheet-out: 220ms;
+  --duration-chart: 260ms;
+  --duration-shimmer: 1.6s;
+  --duration-spin: 1s;
+
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --type-view-title: 400 38px/44px var(--font-serif);
+  --type-view-question: italic 400 20px/28px var(--font-serif);
+  --type-reading: 400 28px/38px var(--font-serif);
+  --type-milestone: 400 21px/29px var(--font-serif);
+  --type-subheading: 400 28px/34px var(--font-serif);
+  --type-empty-attention: italic 400 21px/29px var(--font-serif);
+  --type-brand: 400 22px/28px var(--font-serif);
+  --type-stat-value: 500 40px/44px var(--font-sans);
+  --type-stat-unit: 500 22px/1 var(--font-sans);
+  --type-plate-stat: 500 28px/32px var(--font-sans);
+  --type-plate-unit: 500 16px/1 var(--font-sans);
+  --type-panel-title: 500 15px/20px var(--font-sans);
+  --type-panel-subtitle: 400 13px/19px var(--font-sans);
+  --type-stat-label: 500 13px/18px var(--font-sans);
+  --type-body: 400 14px/21px var(--font-sans);
+  --type-body-intro: 400 15px/23px var(--font-sans);
+  --type-cell: 400 13px/18px var(--font-sans);
+  --type-row-header: 500 14px/20px var(--font-sans);
+  --type-table-header: 500 12px/16px var(--font-sans);
+  --type-meta: 400 12px/18px var(--font-sans);
+  --type-pill: 500 11.5px/1 var(--font-sans);
+  --type-nav: 500 14px/20px var(--font-sans);
+  --type-group-label: 500 12px/16px var(--font-sans);
+  --type-control: 500 13px/18px var(--font-sans);
+  --type-sync: 400 13px/18px var(--font-sans);
+  --type-search: 400 15px/20px var(--font-sans);
+  --type-suppressed: 500 17px/22px var(--font-sans);
+  --type-stat-error: 500 15px/20px var(--font-sans);
+  --type-list-title: 500 15px/22px var(--font-sans);
+  --tracking-stat: -0.02em;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  --gap-header: 44px;
+  --gap-plates: 24px;
+  --gap-sections: 56px;
+  --gap-stats-block: 32px;
+  --gap-stats-inline: 40px;
+  --flex-wide: 2 1 560px;
+  --flex-narrow: 1 1 320px;
+  --flex-half: 1 1 440px;
+  --flex-stat: 1 1 170px;
+  --flex-plate-stat: 1 1 88px;
+
+  --rail-width: 232px;
+  --content-max: 1160px;
+  --content-pad-inline: 40px;
+  --content-pad-end: 72px;
+  --topbar-height: 64px;
+  --phone-bar-height: 52px;
+  --phone-pad-left: max(16px, env(safe-area-inset-left, 0px));
+  --phone-pad-right: max(16px, env(safe-area-inset-right, 0px));
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+
+  --plate-radius: 16px;
+  --plate-pad-block: 24px;
+  --plate-pad-inline: 28px;
+  --popover-radius: 12px;
+  --popover-width: 280px;
+  --popover-rise: 4px;
+  --control-radius: 10px;
+  --control-height: 32px;
+  --control-inset: 3px;
+  --control-gap: 2px;
+  --touch-min: 44px;
+  --rail-item-min: 40px;
+  --sheet-row: 48px;
+  --sheet-max-height: 86dvh;
+  --row-min: 52px;
+  --row-dense: 40px;
+  --search-height: 42px;
+  --pill-height: 20px;
+  --refresh-width: 104px;
+  --icon-nav: 18px;
+  --icon-inline: 16px;
+  --icon-small: 14px;
+  --icon-mark: 20px;
+  --icon-mark-large: 40px;
+  --dot-attention: 7px;
+  --dot-env: 6px;
+  --hairline: 1px;
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 2px;
+  --grabber-width: 36px;
+  --grabber-height: 4px;
+  --suppressed-height: 44px;
+  --login-width: 360px;
+  --measure-reading: 34em;
+  --measure-note: 36em;
+  --measure-cell-note: 14em;
+
+  --chart-height: 240px;
+  --chart-height-short: 168px;
+  --chart-height-tall: 300px;
+  --sparkline-width: 160px;
+  --sparkline-height: 28px;
+  --gauge-height: 44px;
+  --gauge-marker-width: 2px;
+  --gauge-marker-height: 14px;
+  --gauge-tick-height: 6px;
+  --gauge-tick-major-height: 10px;
+  --hbar-height: 10px;
+  --hbar-label-width: 136px;
+  --hbar-value-width: 88px;
+  --share-track-min: 64px;
+  --share-value-min: 40px;
+  --activation-label-width: 184px;
+  --split-height: 14px;
+  --swatch: 10px;
+  --swatch-radius: 2px;
+  --cohort-label-width: 112px;
+  --cohort-size-width: 56px;
+  --cohort-cell-min: 44px;
+  --cohort-cell-height: 36px;
+  --cohort-gap: 2px;
+  --sign-cell-min: 72px;
+  --mood-cell-min: 64px;
+  --flag-value-col: 200px;
+  --flag-source-col: 320px;
+  --diamond-ring: 2px;
+
+  --skeleton-radius: 6px;
+  --skeleton-stat-width: 64px;
+  --skeleton-stat-height: 44px;
+  --skeleton-plate-stat-width: 56px;
+  --skeleton-plate-stat-height: 32px;
+  --skeleton-sub-width: 150px;
+  --skeleton-line-height: 13px;
+}
+
+@media (max-width: 1023.98px) {
+  :root {
+    --type-view-title: 400 32px/38px var(--font-serif);
+    --type-view-question: italic 400 19px/27px var(--font-serif);
+    --type-reading: 400 23px/32px var(--font-serif);
+    --type-milestone: 400 19px/27px var(--font-serif);
+    --type-subheading: 400 24px/30px var(--font-serif);
+    --type-empty-attention: italic 400 19px/27px var(--font-serif);
+    --type-stat-value: 500 32px/36px var(--font-sans);
+    --type-stat-unit: 500 18px/1 var(--font-sans);
+    --type-plate-stat: 500 24px/28px var(--font-sans);
+    --type-body: 400 15px/22px var(--font-sans);
+    --type-search: 400 16px/22px var(--font-sans);
+    --search-height: 44px;
+    --plate-pad-block: 20px;
+    --plate-pad-inline: 20px;
+    --gap-stats-inline: 20px;
+    --gap-stats-block: 24px;
+    --gap-sections: 44px;
+    --flex-stat: 1 1 calc(50% - var(--gap-stats-inline));
+    --chart-height: 200px;
+    --chart-height-tall: 240px;
+    --hbar-label-width: 104px;
+    --hbar-value-width: 76px;
+    --activation-label-width: 128px;
+  }
+}

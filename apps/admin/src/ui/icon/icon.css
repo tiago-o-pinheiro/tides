@@ -1,0 +1,33 @@
+.icon {
+  display: block;
+  flex: none;
+}
+
+.icon * {
+  vector-effect: non-scaling-stroke;
+}
+
+.icon--nav {
+  inline-size: var(--icon-nav);
+  block-size: var(--icon-nav);
+}
+
+.icon--inline {
+  inline-size: var(--icon-inline);
+  block-size: var(--icon-inline);
+}
+
+.icon--small {
+  inline-size: var(--icon-small);
+  block-size: var(--icon-small);
+}
+
+.icon--mark {
+  inline-size: var(--icon-mark);
+  block-size: var(--icon-mark);
+}
+
+.icon--mark-large {
+  inline-size: var(--icon-mark-large);
+  block-size: var(--icon-mark-large);
+}

@@ -1,0 +1,30 @@
+.link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch-min);
+  color: var(--ink-secondary);
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  transition:
+    color var(--d-normal) var(--ease-decel),
+    text-decoration-color var(--d-normal) var(--ease-decel);
+}
+
+.current {
+  color: var(--ink);
+}
+
+@media (hover: hover) {
+  .link:hover,
+  .link:active {
+    color: var(--ink);
+    text-decoration-color: var(--ink-faint);
+  }
+
+  .current:hover,
+  .current:active {
+    text-decoration-color: transparent;
+  }
+}

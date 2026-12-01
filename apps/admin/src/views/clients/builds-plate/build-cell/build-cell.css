@@ -1,0 +1,35 @@
+.build-cell {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-inline-size: var(--measure-cell-note);
+  white-space: normal;
+}
+
+.build-cell__name {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--ink);
+}
+
+.build-cell__newest {
+  padding: 0 var(--space-2);
+  border-radius: var(--pill-height);
+  background: var(--sage-wash);
+  font: var(--type-pill);
+  color: var(--sage-ink);
+}
+
+.build-cell__note {
+  max-inline-size: var(--measure-note);
+  font: var(--type-meta);
+  color: var(--ink-3);
+}
+
+.build-cell__note--attention {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--ink-2);
+}

@@ -1,0 +1,24 @@
+.skip {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+  z-index: var(--z-skip-link);
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  white-space: nowrap;
+  font-family: var(--sans);
+  font-size: 13px;
+  line-height: 1.54;
+  color: var(--ink);
+  background: var(--canvas);
+  text-decoration: none;
+}
+
+.skip:focus {
+  clip-path: none;
+  width: auto;
+  height: auto;
+  padding: var(--s3);
+}

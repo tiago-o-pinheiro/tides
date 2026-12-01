@@ -1,0 +1,20 @@
+.codes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+}
+
+.link {
+  justify-content: center;
+  min-inline-size: var(--touch-min);
+  font-family: var(--sans-medium);
+  font-weight: 500;
+  font-size: var(--fs-lang);
+  letter-spacing: var(--track-lang);
+  text-transform: uppercase;
+}

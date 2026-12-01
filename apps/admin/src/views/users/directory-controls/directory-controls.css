@@ -1,0 +1,16 @@
+.directory-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+  min-inline-size: 0;
+  margin-block-end: var(--gap-plates);
+}
+
+.directory-controls > * {
+  align-self: stretch;
+}
+
+.directory-controls > .select-field {
+  align-self: flex-start;
+}

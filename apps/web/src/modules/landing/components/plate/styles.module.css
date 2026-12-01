@@ -1,0 +1,14 @@
+.card {
+  border-top: 1px solid var(--surface-edge);
+  overflow: hidden;
+  background: var(--surface-card);
+  box-shadow: var(--shadow-card);
+}
+
+.list {
+  border-radius: var(--r-card);
+}
+
+.large {
+  border-radius: var(--r-large);
+}

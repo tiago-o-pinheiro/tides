@@ -1,0 +1,42 @@
+.select-field {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-inline-size: 0;
+  max-inline-size: 100%;
+}
+
+.select-field__label {
+  font: var(--type-meta);
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+
+.select-field__box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  color: var(--ink-2);
+}
+
+.select-field__box > .icon {
+  position: absolute;
+  inset-inline-end: var(--space-3);
+  pointer-events: none;
+}
+
+.select-field__control {
+  appearance: none;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  block-size: var(--touch-min);
+  padding-inline: var(--space-3) calc(var(--space-3) + var(--icon-small) + var(--space-2));
+  border: var(--hairline) solid var(--rule-strong);
+  border-radius: var(--control-radius);
+  background: none;
+  font: var(--type-search);
+  color: var(--ink-2);
+  text-overflow: ellipsis;
+}

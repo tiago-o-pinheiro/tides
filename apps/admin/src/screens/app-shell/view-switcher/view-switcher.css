@@ -1,0 +1,29 @@
+.view-switcher {
+  position: sticky;
+  z-index: 10;
+  inset-block-end: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  inline-size: 100%;
+  min-block-size: calc(var(--phone-bar-height) + var(--safe-bottom));
+  padding: 0 var(--phone-pad-right) var(--safe-bottom) var(--phone-pad-left);
+  border: 0;
+  background: var(--plate);
+  text-align: start;
+}
+
+.view-switcher__current {
+  min-inline-size: 0;
+  font: var(--type-panel-title);
+  color: var(--ink);
+}
+
+.view-switcher__all {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font: var(--type-control);
+  color: var(--ink-2);
+}

@@ -1,0 +1,93 @@
+.t-view-title {
+  margin: 0;
+  font: var(--type-view-title);
+  color: var(--ink);
+}
+
+.t-view-question {
+  margin: 0;
+  font: var(--type-view-question);
+  color: var(--ink-2);
+}
+
+.t-reading {
+  margin: 0;
+  max-inline-size: var(--measure-reading);
+  font: var(--type-reading);
+  color: var(--ink);
+}
+
+.t-milestone {
+  margin: 0;
+  font: var(--type-milestone);
+  color: var(--ink);
+}
+
+.t-subheading {
+  margin: 0;
+  font: var(--type-subheading);
+  color: var(--ink);
+}
+
+.t-empty-attention {
+  margin: 0;
+  font: var(--type-empty-attention);
+  color: var(--ink-2);
+}
+
+.t-stat-value {
+  font: var(--type-stat-value);
+  letter-spacing: var(--tracking-stat);
+  color: var(--ink);
+}
+
+.t-stat-unit {
+  font: var(--type-stat-unit);
+  color: var(--ink-3);
+}
+
+.t-plate-stat {
+  font: var(--type-plate-stat);
+  letter-spacing: var(--tracking-stat);
+  color: var(--ink);
+}
+
+.t-plate-unit {
+  font: var(--type-plate-unit);
+  color: var(--ink-3);
+}
+
+.t-panel-title {
+  margin: 0;
+  font: var(--type-panel-title);
+  color: var(--ink);
+}
+
+.t-panel-subtitle {
+  margin: 0;
+  font: var(--type-panel-subtitle);
+  color: var(--ink-3);
+}
+
+.t-stat-label {
+  margin: 0;
+  font: var(--type-stat-label);
+  color: var(--ink-2);
+}
+
+.t-body {
+  margin: 0;
+  font: var(--type-body);
+  color: var(--ink-body);
+}
+
+.t-cell {
+  font: var(--type-cell);
+  color: var(--ink-2);
+}
+
+.t-meta {
+  margin: 0;
+  font: var(--type-meta);
+  color: var(--ink-3);
+}

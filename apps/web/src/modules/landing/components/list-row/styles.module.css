@@ -1,0 +1,29 @@
+.row {
+  display: grid;
+  gap: 6px;
+  padding: var(--s5);
+}
+
+.row + .row {
+  border-top: 1px solid var(--surface-divider);
+}
+
+.title {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: var(--fs-row-title);
+  line-height: var(--lh-row-title);
+  color: var(--ink);
+}
+
+.body {
+  font-size: var(--fs-row-body);
+  line-height: var(--lh-row-body);
+  color: var(--ink-secondary);
+}
+
+@media (min-width: 48em) {
+  .row {
+    padding: var(--s6) var(--s7);
+  }
+}

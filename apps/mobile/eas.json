@@ -1,0 +1,58 @@
+{
+  "cli": {
+    "version": ">= 18.0.4",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "ios": {
+        "simulator": true
+      }
+    },
+    "preview": {
+      "distribution": "internal",
+      "environment": "preview",
+      "ios": {
+        "resourceClass": "m-medium"
+      },
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://tides-mobile-production.up.railway.app/api",
+        "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "227566637060-sqj3va4iotjfehmvqesvv9prfghhuad5.apps.googleusercontent.com",
+        "EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID": "227566637060-vcol9niggl280mm8movut3h863oraqkg.apps.googleusercontent.com",
+        "EXPO_PUBLIC_SENTRY_DSN": "https://ae1030d4e3ca12defaf7891fab663ce2@o4511394563751936.ingest.de.sentry.io/4511394564145232",
+        "EXPO_PUBLIC_FEEDBACK_EMAIL": "hello@example.com"
+      }
+    },
+    "preview-light": {
+      "extends": "preview",
+      "env": {
+        "EXPO_PUBLIC_TIDES_THEME": "light"
+      }
+    },
+    "production": {
+      "autoIncrement": true,
+      "environment": "production",
+      "ios": {
+        "resourceClass": "m-medium"
+      },
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://tides-mobile-production.up.railway.app/api",
+        "EXPO_PUBLIC_GOOGLE_WEB_CLIENT_ID": "227566637060-sqj3va4iotjfehmvqesvv9prfghhuad5.apps.googleusercontent.com",
+        "EXPO_PUBLIC_GOOGLE_IOS_CLIENT_ID": "227566637060-vcol9niggl280mm8movut3h863oraqkg.apps.googleusercontent.com",
+        "EXPO_PUBLIC_SENTRY_DSN": "https://ae1030d4e3ca12defaf7891fab663ce2@o4511394563751936.ingest.de.sentry.io/4511394564145232",
+        "EXPO_PUBLIC_FEEDBACK_EMAIL": "hello@example.com"
+      }
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "appleId": "hello@example.com",
+        "ascAppId": "6800705358",
+        "appleTeamId": "7JW2M6NJBP"
+      }
+    }
+  }
+}

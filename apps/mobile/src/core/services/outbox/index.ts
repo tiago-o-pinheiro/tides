@@ -1,0 +1,6 @@
+export { outboxStore, nextOutboxId, ONBOARDING_COMPLETION_OUTBOX_ID } from './outbox-store'
+export type { OutboxItem, ProfilePatchBody } from './outbox-store'
+export { syncOutbox } from './sync-manager'
+export { patchMeOptimistic } from './patch-me-optimistic'
+export { recordQuestionsResponse } from './record-questions-response'
+export type { PatchMeOutcome } from './patch-me-optimistic'

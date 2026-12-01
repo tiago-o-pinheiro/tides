@@ -1,0 +1,10 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "Tides usa tu ubicación para saber el nombre de tu ciudad, leer el tiempo y el cielo a tu alrededor y guardar más o menos dónde escribiste cada entrada.",
+    "NSHealthUpdateUsageDescription": "Tides guarda en Salud el estado de ánimo que eliges cada día, para que puedas verlo junto al resto de tus datos de salud. Lo que escribes nunca se guarda allí.",
+    "NSHealthShareUsageDescription": "Tides no lee datos de Salud; solo guarda el estado de ánimo que eliges si activas esta opción en los ajustes de Tides.",
+    "CFBundleDisplayName": "Tides Diario",
+    "CFBundleName": "Tides Diario",
+    "NSMicrophoneUsageDescription": "Tides usa el micrófono para que puedas dictar tu entrada en lugar de escribirla. La grabación se envía a OpenAI para transcribirla. Tides no la guarda en sus servidores."
+  }
+}

@@ -1,0 +1,31 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 420px;
+  margin-inline: auto;
+  padding: var(--s8) var(--s5) var(--s7);
+  text-align: center;
+}
+
+.caption {
+  margin-block-start: var(--s5);
+  max-width: 32ch;
+  font-size: var(--fs-row-body);
+  line-height: var(--lh-row-body);
+  color: var(--ink-reading);
+  text-wrap: balance;
+}
+
+.preview {
+  margin-block-start: var(--s2);
+  font-size: var(--fs-small);
+  line-height: var(--lh-small);
+  color: var(--ink-tertiary-on-card);
+}
+
+@media (min-width: 64em) {
+  .card {
+    padding: var(--s10) var(--s8) var(--s8);
+  }
+}

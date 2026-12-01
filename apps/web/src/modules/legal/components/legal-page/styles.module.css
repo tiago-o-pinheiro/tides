@@ -1,0 +1,21 @@
+.page {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  width: min(100% - 2 * var(--site-gutter), 68ch);
+  margin-inline: auto;
+  margin-block-end: var(--section-gap);
+}
+
+.document {
+  scroll-margin-block-start: var(--anchor-clearance);
+  margin-block-start: clamp(48px, 7vh, 80px);
+}

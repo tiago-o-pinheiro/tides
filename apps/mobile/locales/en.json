@@ -1,0 +1,10 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "Tides uses your location to name your city, read the weather and sky around you, and keep roughly where each entry was written.",
+    "NSHealthUpdateUsageDescription": "Tides adds the mood you choose each day to Apple Health as State of Mind, so you can see it beside the rest of your health data. What you write is never added.",
+    "NSHealthShareUsageDescription": "Tides does not read Apple Health data; it only saves the mood you choose if you turn this on in Tides settings.",
+    "CFBundleDisplayName": "Tides Diary",
+    "CFBundleName": "Tides Diary",
+    "NSMicrophoneUsageDescription": "Tides uses the microphone so you can speak your entry instead of typing it. The recording is sent to OpenAI to be written out. Tides doesn't keep it on its servers."
+  }
+}

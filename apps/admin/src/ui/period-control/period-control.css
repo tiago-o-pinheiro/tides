@@ -1,0 +1,36 @@
+.period-control {
+  display: inline-flex;
+  gap: var(--control-gap);
+  padding: var(--control-inset);
+  border: var(--hairline) solid var(--rule-strong);
+  border-radius: var(--control-radius);
+}
+
+.period-control__option {
+  block-size: calc(var(--control-height) - 2 * var(--control-inset));
+  padding-inline: var(--space-3);
+  border: 0;
+  border-radius: calc(var(--control-radius) - var(--control-inset));
+  background: none;
+  font: var(--type-control);
+  color: var(--ink-2);
+  white-space: nowrap;
+  transition:
+    color var(--duration-hover) var(--ease-out),
+    background-color var(--duration-hover) var(--ease-out);
+}
+
+.period-control__option:hover {
+  color: var(--ink);
+}
+
+.period-control__option[aria-pressed='true'] {
+  background: var(--sage-wash);
+  color: var(--ink);
+}
+
+@media (max-width: 1023.98px) {
+  .period-control__option {
+    block-size: var(--touch-min);
+  }
+}

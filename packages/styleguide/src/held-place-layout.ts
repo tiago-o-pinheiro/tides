@@ -1,0 +1,1 @@
+export const HELD_PLACE_FONT_SCALE_CEILING = 1.4

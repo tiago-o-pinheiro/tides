@@ -1,0 +1,33 @@
+.mark {
+  display: inline-flex;
+  align-items: center;
+  column-gap: 10px;
+}
+
+.glyph {
+  display: block;
+  width: var(--s7);
+  height: var(--s7);
+  flex: none;
+}
+
+.wordmark {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: var(--fs-wordmark);
+  line-height: 1;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+}
+
+@media (max-width: 29.99em) {
+  .collapsible {
+    min-width: var(--touch-min);
+    min-height: var(--touch-min);
+    justify-content: center;
+  }
+
+  .collapsible .wordmark {
+    display: none;
+  }
+}

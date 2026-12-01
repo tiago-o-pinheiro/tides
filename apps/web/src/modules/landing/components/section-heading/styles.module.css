@@ -1,0 +1,32 @@
+.head {
+  display: grid;
+  gap: var(--s3);
+}
+
+.voice {
+  font-family: var(--serif-italic);
+  font-style: italic;
+  font-weight: 400;
+  font-size: var(--fs-impression);
+  line-height: var(--lh-impression);
+  color: var(--ink-secondary);
+}
+
+.title {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: var(--fs-h2);
+  line-height: var(--lh-h2);
+  letter-spacing: -0.005em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.description {
+  margin-block-start: var(--s2);
+  max-width: 40ch;
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--ink-secondary);
+  text-wrap: pretty;
+}

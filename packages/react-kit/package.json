@@ -1,0 +1,29 @@
+{
+  "name": "@tides/react-kit",
+  "private": true,
+  "version": "0.0.0",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@tides/helpers": "workspace:*",
+    "@tides/http-client": "workspace:*",
+    "@tides/models": "workspace:*",
+    "@tides/utils": "workspace:*"
+  },
+  "peerDependencies": {
+    "react": ">=19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.10",
+    "@types/react-test-renderer": "^19",
+    "react": "19.1.0",
+    "react-test-renderer": "19.1.0",
+    "typescript": "^5.5.0",
+    "vitest": "^4.1.5"
+  }
+}
